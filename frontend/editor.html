@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <button onclick="goBack()">⬅ Back</button>
+        <h2 id="docTitle"></h2>
+        <div id="status">Connecting...</div>
+    </div>
+
+    <div class="editor-box">
+        <textarea id="editor"></textarea>
+    </div>
+
+    <div class="info">
+        <div id="typingInfo"></div>
+        <div id="cursorInfo"></div>
+    </div>
+</div>
+
+<script type="module" src="script.js"></script>
+
+<script>
+function goBack() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.doc-card {
+    padding: 15px;
+    background: white;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+}
+
+.doc-card:hover {
+    background: #f1f5f9;
+}
